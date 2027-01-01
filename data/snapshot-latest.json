@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-31 19:54 UTC",
+ "generated_at": "2027-01-01 07:01 UTC",
  "chain": {
   "name": "Robinhood Chain",
   "id": 4663,
   "rpc": "https://rpc.mainnet.chain.robinhood.com",
-  "head_block": 150711214,
+  "head_block": 150992201,
   "scanned_blocks": 60000,
   "block_ms": 101
  },
- "eth_usd": 1587.98,
+ "eth_usd": 1600.38,
  "rpc_calls": 25,
- "curves_seen": 102,
+ "curves_seen": 69,
  "tokens": [],
- "logos_at": "2026-12-31 19:54 UTC"
+ "logos_at": "2027-01-01 07:01 UTC"
 }
